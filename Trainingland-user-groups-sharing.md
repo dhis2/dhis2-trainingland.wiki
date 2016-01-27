@@ -33,14 +33,14 @@ Example:
 
 ### Output
 Any output, i.e. report favorites, dashboards, standard reports, should be shared with specific groups other than the ”Data access” and ”Details” groups. Examples of the groups currently used is for example:
-Trainingland dashboards
-National EPI
-District EPI
-National Malaria Control
-District Malaria Control
-WHO Malaria
-WHO Malaria facility dashboard
-Etc
+- Trainingland dashboards
+- National EPI
+- District EPI
+- National Malaria Control
+- District Malaria Control
+- WHO Malaria
+- WHO Malaria facility dashboard
+- Etc
 
 
 ### Trainingland admins
@@ -55,13 +55,6 @@ In this case, all common data elements and indicators will have both Data access
 
 Two users could then be configured like this, to use almost all the same data, but have completely customizable outputs:
 
-
-User
-User role
-User groups
-Training user
-Data analysis
-Data access – core; Details – malaria; District malaria control
-WHO malaria demo
-Data analysis
-Data access – WHO; Details – malaria; WHO Malaria
+| User | User role | User groups |
+| Training user | Data analysis | Data access – core; Details – malaria; District malaria control |
+| WHO malaria demo |Data analysis | Data access – WHO; Details – malaria; WHO Malaria |
