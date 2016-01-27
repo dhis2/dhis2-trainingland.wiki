@@ -1,3 +1,0 @@
-# Trainingland wiki
-
-Resources: 
