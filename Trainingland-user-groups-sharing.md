@@ -56,5 +56,6 @@ In this case, all common data elements and indicators will have both Data access
 Two users could then be configured like this, to use almost all the same data, but have completely customizable outputs:
 
 | User | User role | User groups |
+| --- | --- | --- |
 | Training user | Data analysis | Data access – core; Details – malaria; District malaria control |
 | WHO malaria demo |Data analysis | Data access – WHO; Details – malaria; WHO Malaria |
