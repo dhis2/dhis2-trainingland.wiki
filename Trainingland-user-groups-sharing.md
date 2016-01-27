@@ -22,13 +22,18 @@ This setup makes it possible to reuse even the data element and indicator groups
 This group pertains only to data element and indicator groups, and can be used in cases where you want certain users to see more specific data element groups for a certain area. For example, there is one main ”Immunization” data element group that any user will see (because it is shared with the ”Data access” groups. However, additional sub-groups can be added for e.g. Immunisation and shared with the ”Details – immunisation” group:
 
 Example:
-|Group|Shared with user groups|
-|---|---|
-|Immunisation|Data access – core/WHO|
-|Immunisation – vaccines|Details - immunisation|
-|Immunisation – stock|Details - immunisation|
-|Immunisation – cold chain|Details - immunisation|
+| Group | Shared with user groups |
+| --- | --- |
+| Immunisation | Data access – core/WHO |
+| Immunisation – vaccines | Details - immunisation |
+| Immunisation – stock | Details - immunisation |
+| Immunisation – cold chain | Details - immunisation |
 
+| a 	| b 	|   	|   	|   	|
+|---	|---	|---	|---	|---	|
+| c 	| d 	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
 
 ### Output
 Any output, i.e. report favorites, dashboards, standard reports, should be shared with specific groups other than the ”Data access” and ”Details” groups. Examples of the groups currently used is for example:
