@@ -29,11 +29,13 @@ Example:
 | Immunisation – stock | Details - immunisation |
 | Immunisation – cold chain | Details - immunisation |
 
-| a 	| b 	|   	|   	|   	|
-|---	|---	|---	|---	|---	|
-| c 	| d 	|   	|   	|   	|
-|   	|   	|   	|   	|   	|
-|   	|   	|   	|   	|   	|
+
+| a 	| b 	|
+|---	|---	|
+| c 	| d 	|
+|   	|   	|
+|   	|   	|
+
 
 ### Output
 Any output, i.e. report favorites, dashboards, standard reports, should be shared with specific groups other than the ”Data access” and ”Details” groups. Examples of the groups currently used is for example:
