@@ -1,16 +1,16 @@
-* ANC 1st visit coverage
-* ANC 1st visit under 16 weeks (MISSING)
-* PMTCT HIV+-ve mothers on ART
+* Antenatal Care (ANC) 1st visit coverage
+* Antenatal Care (ANC) 1st visit under 16 weeks (MISSING)
+* HIV+-ve mothers on treatment for Prevention of mother to child care (PMTCT)
 * Stillbirth rate 
 * Maternal death audit rate
 * Neonatal Mortality Rate 
 * Emergency Obstetric Care (EmOnc) met need (MISSING)
 * Breast feeding < 1 hour rate 
-* PNC < 2 days rate  
-* HEI tested at 2 months 
+* Postnatal care (PNC) < 2 days rate  
+* HIV exposed infants (HEI) tested at 2 months 
 * EPI coverage 
 * EPI dropout 
 * Exclusive breast feeding at 6 months (MISSING)
 * Underweight for age (MISSING)
-* IMCI disease incidence (MISSING)
+* Integrated management of child Care (IMCI) disease incidence (MISSING)
  
