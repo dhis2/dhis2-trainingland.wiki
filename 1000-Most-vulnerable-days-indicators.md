@@ -2,7 +2,7 @@
 * ANC 1st visit under 16 weeks (MISSING)
 * PMTCT HIV+-ve mothers on ART
 * Maternal death audit rate
-* Emonc met need (MISSING)
+* Emergency Obstetric Care (EmOnc) met need (MISSING)
 * Breast feeding < 1 hour rate 
 * PNC < 2 days rate  
 * HEI tested at 2 months 
